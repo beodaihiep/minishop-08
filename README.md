@@ -7,8 +7,8 @@
 - php artisan serve
 
 ## Tien do MiniShop
-- [x] Route admin
-- [ ] Blade layout (P07)
+- [x] Route admin (P06)
+- [x] Blade layout (P07)
 - [ ] Migration 2 bang (P08)
 - [ ] CRUD 2 bang (P12)
 
